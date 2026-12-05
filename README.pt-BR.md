@@ -1,0 +1,43 @@
+# Web Business Studies
+
+[English](README.md)
+
+Quero começar a vender sites pra negócios locais, tipo barbearias, estéticas e padarias, e fazer vídeos sobre o processo. Além de fazer o site, preciso saber como fazer ele aparecer no Google, como receber pagamento com Pix e cartão, como colocar no ar e manter rodando, e como cobrar e vender o trabalho.
+
+Esse repositório é onde eu guardo as minhas anotações disso. Uma regra que eu sigo aqui: nunca faço commit de chave de API, token ou dado de cliente. As chaves ficam em variável de ambiente e os arquivos `.env` ficam fora do Git.
+
+## Como tá organizado
+
+As anotações ficam divididas em quatro áreas dentro de `notes/`: `seo`, `payments` (pagamentos), `delivery` (CI/CD e deploy) e `selling` (vendas: oferta, preço, proposta e LGPD). Dentro de cada área, cada tema tem sua própria pasta numerada, na ordem em que eu estudei naquela área. Toda pasta tem a mesma anotação em dois idiomas: `.en.md` pra inglês e `.pt-BR.md` pra português.
+
+A pasta `examples/` é pro que eu construo enquanto estudo, tipo teste de webhook, arquivo de workflow e sitemap.
+
+O [roadmap](ROADMAP.pt-BR.md) tem os temas que eu ainda quero estudar, separados por área e nível. Eu marco o tema quando escrevo a anotação dele.
+
+## Anotações
+
+### SEO
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### Pagamentos
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### Entrega
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### Vendas
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+## Como eu estudo
+
+Eu leio ou assisto alguma coisa sobre o tema, escrevo as anotações com as minhas palavras e depois reviso pra corrigir o que entendi errado. Quando dá, eu testo nos meus próprios projetos, tipo o [LocTis](https://github.com/felipebsa/LocTis) e o [Nippon-System](https://github.com/felipebsa/Nippon-System), ou no site de algum cliente.
+
+## Referências

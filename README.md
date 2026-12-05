@@ -1,61 +1,43 @@
-# Web business studies / Estudos de negócios web
+# Web Business Studies
 
-[English](#english) | [Português](#português)
+[Português](README.pt-BR.md)
 
-## English
+I want to start selling websites to local businesses, like barbershops, beauty studios and bakeries, and make videos about the process. Besides building the site, I need to know how to get it found on Google, how to take payments with Pix and cards, how to deploy it and keep it running, and how to price and sell the work.
 
-I want to start selling websites to local businesses, such as barbershops, beauty studios and bakeries, and to make videos about the process. This repository holds my notes on search engine optimization (SEO), payments, delivery (CI/CD, deploys and cloud basics) and selling.
+This repository is where I keep my notes from that. One rule I follow here: I never commit API keys, tokens or customer data. Keys stay in environment variables and `.env` files stay out of Git.
 
-Rule for this repository: I never commit API keys, tokens or customer data. Payment keys live in environment variables, and `.env` files stay out of Git.
+## How it's organized
 
-### Structure
+The notes are split into four areas inside `notes/`: `seo`, `payments`, `delivery` (CI/CD and deploys) and `selling` (offer, pricing, proposals and LGPD). Inside each area, every topic has its own numbered folder, in the order I studied it in that area. Every folder has the same note in two languages: `.en.md` for English and `.pt-BR.md` for Portuguese.
 
-```text
-web-business-study/
-├── notes/
-│   ├── seo/
-│   ├── payments/
-│   ├── delivery/
-│   └── selling/
-├── templates/       SEO checklist, launch checklist, proposal, case study
-├── case-studies/    one folder per real project
-├── examples/        small experiments (webhooks, workflows, sitemaps)
-├── ROADMAP.md
-└── JOURNAL.md
-```
+The `examples/` folder is for what I build while studying, like webhook tests, workflow files and sitemaps.
 
-### How I use it
+The [roadmap](ROADMAP.md) has the topics I still want to study, grouped by area and level. I tick a topic when I write its note.
 
-1. Pick the next topic in ROADMAP.md.
-2. Write the note in my own words and test it on a real project, such as LocTis or a client site.
-3. Turn what I learn into a checklist in templates/.
-4. Add an entry to JOURNAL.md and commit.
+## Notes
 
-## Português
+### SEO
 
-Quero começar a vender sites pra negócios locais, como barbearias, estéticas e padarias, e fazer vídeos sobre o processo. Este repositório guarda minhas anotações de SEO, pagamentos, entrega (CI/CD, deploys e noções de cloud) e vendas.
+| # | Topic | English | Português |
+|---|---|---|---|
 
-Regra deste repositório: nunca faço commit de chaves de API, tokens ou dados de clientes. As chaves de pagamento ficam em variáveis de ambiente, e arquivos `.env` ficam fora do Git.
+### Payments
 
-### Estrutura
+| # | Topic | English | Português |
+|---|---|---|---|
 
-```text
-web-business-study/
-├── notes/
-│   ├── seo/
-│   ├── payments/
-│   ├── delivery/
-│   └── selling/
-├── templates/       checklist de SEO, checklist de lançamento, proposta, estudo de caso
-├── case-studies/    uma pasta pra cada projeto real
-├── examples/        experimentos pequenos (webhooks, workflows, sitemaps)
-├── ROADMAP.md
-└── JOURNAL.md
-```
+### Delivery
 
-### Como eu uso
+| # | Topic | English | Português |
+|---|---|---|---|
 
-1. Escolho o próximo tópico no ROADMAP.md.
-2. Escrevo a anotação com minhas palavras e testo num projeto real, como o LocTis ou o site de um cliente.
-3. Transformo o que aprendi em checklist dentro de templates/.
-4. Adiciono uma entrada no JOURNAL.md e faço o commit.
+### Selling
+
+| # | Topic | English | Português |
+|---|---|---|---|
+
+## How I study
+
+I read or watch something about the topic, write the notes in my own words, and then review them to fix what I got wrong. When I can, I test it on my own projects, like [LocTis](https://github.com/felipebsa/LocTis) and [Nippon-System](https://github.com/felipebsa/Nippon-System), or on a client site.
+
+## References
