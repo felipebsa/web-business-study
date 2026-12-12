@@ -141,6 +141,10 @@ Temas por área e nível. Ordem que eu pensei: começar pelo básico de entrega 
 
 ### Nível 2: intermediário
 
+- [ ] Capturando regras de negócio (continua "O que eu aprendo com o cliente" do Nível 1)
+  - Quais perguntas revelam as regras do negócio?
+  - Como eu escrevo uma regra de um jeito que ela vire teste?
+  - O que fica no back end e o que fica na tela?
 - [ ] Propostas e contratos simples
   - O que vai numa proposta?
   - De quem é o site e o domínio?
