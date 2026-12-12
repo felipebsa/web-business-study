@@ -14,6 +14,8 @@ The `examples/` folder is for what I build while studying, like webhook tests, w
 
 The [roadmap](ROADMAP.md) has the topics I still want to study, grouped by area and level. I tick a topic when I write its note.
 
+See also: [ai-study](https://github.com/felipebsa/ai-study) for deploying AI services and running them in production, and [frontend-study](https://github.com/felipebsa/frontend-study) for design, 3D and animation.
+
 ## Notes
 
 ### SEO

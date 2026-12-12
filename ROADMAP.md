@@ -141,6 +141,10 @@ Topics by area and level. Suggested order: delivery basics (CI/CD) and SEO first
 
 ### Level 2: intermediate
 
+- [ ] Capturing business rules (follows "What I learn from the client" from Level 1)
+  - Which questions reveal the rules of the business?
+  - How do I write a rule so it can become a test?
+  - What goes in the back end and what stays on the screen?
 - [ ] Proposals and simple contracts
   - What goes into a proposal?
   - Who owns the site and the domain?

@@ -14,6 +14,8 @@ A pasta `examples/` é pro que eu construo enquanto estudo, tipo teste de webhoo
 
 O [roadmap](ROADMAP.pt-BR.md) tem os temas que eu ainda quero estudar, separados por área e nível. Eu marco o tema quando escrevo a anotação dele.
 
+Veja também: o [ai-study](https://github.com/felipebsa/ai-study) pra deploy e produção de serviços com IA, e o [frontend-study](https://github.com/felipebsa/frontend-study) pra design, 3D e animação.
+
 ## Anotações
 
 ### SEO
