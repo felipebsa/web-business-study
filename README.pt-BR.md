@@ -14,7 +14,7 @@ A pasta `examples/` é pro que eu construo enquanto estudo, tipo teste de webhoo
 
 O [roadmap](ROADMAP.pt-BR.md) tem os temas que eu ainda quero estudar, separados por área e nível. Eu marco o tema quando escrevo a anotação dele.
 
-Veja também: o [ai-study](https://github.com/felipebsa/ai-study) pra deploy e produção de serviços com IA, e o [frontend-study](https://github.com/felipebsa/frontend-study) pra design, 3D e animação.
+Veja também: o [ai-study](https://github.com/felipebsa/ai-study) pra deploy e produção de serviços com IA, o [frontend-study](https://github.com/felipebsa/frontend-study) pra design e o [3d-web-study](https://github.com/felipebsa/3d-web-study) pra 3D e animação com scroll.
 
 ## Anotações
 
@@ -40,6 +40,6 @@ Veja também: o [ai-study](https://github.com/felipebsa/ai-study) pra deploy e p
 
 ## Como eu estudo
 
-Eu leio ou assisto alguma coisa sobre o tema, escrevo as anotações com as minhas palavras e depois reviso pra corrigir o que entendi errado. Quando dá, eu testo nos meus próprios projetos, tipo o [LocTis](https://github.com/felipebsa/LocTis) e o [Nippon-System](https://github.com/felipebsa/Nippon-System), ou no site de algum cliente.
+Eu leio ou assisto alguma coisa sobre o tema, escrevo as anotações com as minhas palavras e depois reviso pra corrigir o que entendi errado. Quando dá, eu testo nos meus próprios projetos, tipo o [Nidaris](https://github.com/felipebsa/Nidaris) e o [Nippon-System](https://github.com/felipebsa/Nippon-System), ou no site de algum cliente.
 
 ## Referências
