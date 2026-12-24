@@ -2,7 +2,7 @@
 
 [Português](ROADMAP.pt-BR.md)
 
-Topics by area and level. Suggested order: delivery basics (CI/CD) and SEO first, payments next to the LocTis work, selling in parallel with the first client.
+Topics by area and level. Suggested order: delivery basics (CI/CD) and SEO first, payments next to the Nidaris work, selling in parallel with the first client.
 
 ## SEO
 

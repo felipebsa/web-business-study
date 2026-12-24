@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md)
 
-Temas por área e nível. Ordem que eu pensei: começar pelo básico de entrega (CI/CD) e por SEO, pagamentos junto com o trabalho no LocTis, e vendas em paralelo com o primeiro cliente.
+Temas por área e nível. Ordem que eu pensei: começar pelo básico de entrega (CI/CD) e por SEO, pagamentos junto com o trabalho no Nidaris, e vendas em paralelo com o primeiro cliente.
 
 ## SEO
 
