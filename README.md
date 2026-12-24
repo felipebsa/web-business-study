@@ -14,7 +14,7 @@ The `examples/` folder is for what I build while studying, like webhook tests, w
 
 The [roadmap](ROADMAP.md) has the topics I still want to study, grouped by area and level. I tick a topic when I write its note.
 
-See also: [ai-study](https://github.com/felipebsa/ai-study) for deploying AI services and running them in production, and [frontend-study](https://github.com/felipebsa/frontend-study) for design, 3D and animation.
+See also: [ai-study](https://github.com/felipebsa/ai-study) for deploying AI services and running them in production, [frontend-study](https://github.com/felipebsa/frontend-study) for design, and [3d-web-study](https://github.com/felipebsa/3d-web-study) for 3D and scroll animation.
 
 ## Notes
 
@@ -40,6 +40,6 @@ See also: [ai-study](https://github.com/felipebsa/ai-study) for deploying AI ser
 
 ## How I study
 
-I read or watch something about the topic, write the notes in my own words, and then review them to fix what I got wrong. When I can, I test it on my own projects, like [LocTis](https://github.com/felipebsa/LocTis) and [Nippon-System](https://github.com/felipebsa/Nippon-System), or on a client site.
+I read or watch something about the topic, write the notes in my own words, and then review them to fix what I got wrong. When I can, I test it on my own projects, like [Nidaris](https://github.com/felipebsa/Nidaris) and [Nippon-System](https://github.com/felipebsa/Nippon-System), or on a client site.
 
 ## References
