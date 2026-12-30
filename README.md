@@ -8,7 +8,7 @@ This repository is where I keep my notes from that. One rule I follow here: I ne
 
 ## How it's organized
 
-The notes are split into four areas inside `notes/`: `seo`, `payments`, `delivery` (CI/CD and deploys) and `selling` (offer, pricing, proposals and LGPD). Inside each area, every topic has its own numbered folder, in the order I studied it in that area. Every folder has the same note in two languages: `.en.md` for English and `.pt-BR.md` for Portuguese.
+The notes are split into four areas inside `notes/`: `seo`, `payments`, `delivery` (CI/CD and deploys) and `selling` (offer, pricing, proposals, licenses and LGPD). Inside each area, every topic has its own numbered folder, in the order I studied it in that area. Every folder has the same note in two languages: `.en.md` for English and `.pt-BR.md` for Portuguese.
 
 The `examples/` folder is for what I build while studying, like webhook tests, workflow files and sitemaps.
 
@@ -37,6 +37,7 @@ See also: [ai-study](https://github.com/felipebsa/ai-study) for deploying AI ser
 
 | # | Topic | English | Português |
 |---|---|---|---|
+| 01 | Software licenses | [Read](notes/selling/01-software-licenses/software-licenses.en.md) | [Ler](notes/selling/01-software-licenses/software-licenses.pt-BR.md) |
 
 ## How I study
 

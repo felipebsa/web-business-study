@@ -8,7 +8,7 @@ Esse repositório é onde eu guardo as minhas anotações disso. Uma regra que e
 
 ## Como tá organizado
 
-As anotações ficam divididas em quatro áreas dentro de `notes/`: `seo`, `payments` (pagamentos), `delivery` (CI/CD e deploy) e `selling` (vendas: oferta, preço, proposta e LGPD). Dentro de cada área, cada tema tem sua própria pasta numerada, na ordem em que eu estudei naquela área. Toda pasta tem a mesma anotação em dois idiomas: `.en.md` pra inglês e `.pt-BR.md` pra português.
+As anotações ficam divididas em quatro áreas dentro de `notes/`: `seo`, `payments` (pagamentos), `delivery` (CI/CD e deploy) e `selling` (vendas: oferta, preço, proposta, licenças e LGPD). Dentro de cada área, cada tema tem sua própria pasta numerada, na ordem em que eu estudei naquela área. Toda pasta tem a mesma anotação em dois idiomas: `.en.md` pra inglês e `.pt-BR.md` pra português.
 
 A pasta `examples/` é pro que eu construo enquanto estudo, tipo teste de webhook, arquivo de workflow e sitemap.
 
@@ -37,6 +37,7 @@ Veja também: o [ai-study](https://github.com/felipebsa/ai-study) pra deploy e p
 
 | # | Tema | English | Português |
 |---|---|---|---|
+| 01 | Licenças de software | [Read](notes/selling/01-software-licenses/software-licenses.en.md) | [Ler](notes/selling/01-software-licenses/software-licenses.pt-BR.md) |
 
 ## Como eu estudo
 

@@ -149,6 +149,10 @@ Topics by area and level. Suggested order: delivery basics (CI/CD) and SEO first
   - What goes into a proposal?
   - Who owns the site and the domain?
   - What happens when the client stops paying?
+- [x] Software licenses
+  - What can people do with code that has no license?
+  - What is the difference between permissive and copyleft?
+  - Which license fits each of my projects?
 - [ ] LGPD basics
   - Which personal data does a booking system store?
   - What must a privacy notice say?

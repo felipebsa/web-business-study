@@ -149,6 +149,10 @@ Temas por área e nível. Ordem que eu pensei: começar pelo básico de entrega 
   - O que vai numa proposta?
   - De quem é o site e o domínio?
   - O que acontece quando o cliente para de pagar?
+- [x] Licenças de software
+  - O que os outros podem fazer com um código sem licença?
+  - Qual a diferença entre permissiva e copyleft?
+  - Qual licença combina com cada projeto meu?
 - [ ] Básico de LGPD
   - Quais dados pessoais um sistema de agendamento guarda?
   - O que um aviso de privacidade precisa dizer?
