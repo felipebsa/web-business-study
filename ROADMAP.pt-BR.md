@@ -153,6 +153,10 @@ Temas por área e nível. Ordem que eu pensei: começar pelo básico de entrega 
   - O que os outros podem fazer com um código sem licença?
   - Qual a diferença entre permissiva e copyleft?
   - Qual licença combina com cada projeto meu?
+- [x] Marcas e o INPI
+  - Como eu sei se um nome já tem dono?
+  - Em qual classe um projeto entra?
+  - Como funciona e quanto custa o registro?
 - [ ] Básico de LGPD
   - Quais dados pessoais um sistema de agendamento guarda?
   - O que um aviso de privacidade precisa dizer?

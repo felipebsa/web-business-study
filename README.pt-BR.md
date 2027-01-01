@@ -38,6 +38,7 @@ Veja também: o [ai-study](https://github.com/felipebsa/ai-study) pra deploy e p
 | # | Tema | English | Português |
 |---|---|---|---|
 | 01 | Licenças de software | [Read](notes/selling/01-software-licenses/software-licenses.en.md) | [Ler](notes/selling/01-software-licenses/software-licenses.pt-BR.md) |
+| 02 | Marcas e o INPI | [Read](notes/selling/02-trademarks-inpi/trademarks-inpi.en.md) | [Ler](notes/selling/02-trademarks-inpi/trademarks-inpi.pt-BR.md) |
 
 ## Como eu estudo
 

@@ -153,6 +153,10 @@ Topics by area and level. Suggested order: delivery basics (CI/CD) and SEO first
   - What can people do with code that has no license?
   - What is the difference between permissive and copyleft?
   - Which license fits each of my projects?
+- [x] Trademarks and INPI
+  - How do I know if a name already has an owner?
+  - Which class does a project fall in?
+  - How does registration work and what does it cost?
 - [ ] LGPD basics
   - Which personal data does a booking system store?
   - What must a privacy notice say?
